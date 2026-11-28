@@ -1,0 +1,11 @@
+fastapi==0.121.0
+uvicorn[standard]==0.38.0
+firebase-admin==7.1.0
+python-dotenv==1.2.1
+pywinauto==0.6.9
+psutil==7.1.0
+pyperclip==1.11.0
+pywin32==311; platform_system == "Windows"
+winrt-Windows.UI.Notifications.Management==4!10.0.28000.2957; platform_system == "Windows"
+winrt-Windows.UI.Notifications==4!10.0.28000.2957; platform_system == "Windows"
+winrt-Windows.ApplicationModel
