@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+serviceAccountKey.json
+app/data/*.json
+dist/
+build/
+msix/staging/
+msix/PermissionHelper/bin/
+msix/PermissionHelper/obj/
+msix/PermissionHelper/publish/
+msix/*.msix
+msix/*.cer
+msix/*.pfx
+*.log
